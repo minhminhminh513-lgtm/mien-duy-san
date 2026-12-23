@@ -1,0 +1,6 @@
+{
+  "name": "Sân Chơi",
+  "description": "Web trò chơi gồm Rắn săn mồi, Ghép số 2048 và Cờ Caro 15×15 với bảng điểm cá nhân và âm thanh sống động.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

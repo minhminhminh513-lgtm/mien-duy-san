@@ -1,0 +1,246 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #160A2B;
+    color: #FFFBEB;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Sparkling Festival Jewel Glassmorphism (Vibrant Bling-Bling UI) */
+.glass-festival {
+  background: linear-gradient(145deg, rgba(35, 16, 66, 0.78) 0%, rgba(20, 12, 46, 0.84) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(251, 191, 36, 0.45);
+  box-shadow:
+    0 12px 34px rgba(10, 4, 26, 0.45),
+    inset 0 1px 0 rgba(255, 240, 180, 0.28);
+}
+
+.glass-festival-strong {
+  background: linear-gradient(155deg, rgba(42, 18, 78, 0.88) 0%, rgba(24, 10, 48, 0.92) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 2px solid rgba(252, 211, 77, 0.62);
+  box-shadow:
+    0 20px 50px rgba(8, 2, 22, 0.58),
+    0 0 28px rgba(251, 191, 36, 0.22),
+    inset 0 1px 0 rgba(255, 245, 200, 0.42);
+}
+
+/* High-contrast warm ivory HUD chip (for light board backgrounds) */
+.glass-ivory {
+  background: rgba(255, 251, 242, 0.90);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(217, 155, 56, 0.65);
+  box-shadow: 0 10px 28px rgba(34, 18, 6, 0.24);
+}
+
+.glass-ivory-strong {
+  background: rgba(255, 252, 245, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 2px solid rgba(234, 179, 8, 0.72);
+  box-shadow:
+    0 16px 40px rgba(30, 14, 4, 0.30),
+    0 0 20px rgba(251, 191, 36, 0.24);
+}
+
+/* Glossy 3D Bling Game Buttons */
+.btn-bling-gold {
+  background: linear-gradient(180deg, #FEF08A 0%, #FACC15 35%, #EAB308 75%, #CA8A04 100%);
+  color: #2B1304;
+  border: 2px solid #FFFBEB;
+  box-shadow:
+    0 6px 0 #92400E,
+    0 14px 32px rgba(250, 204, 21, 0.52),
+    inset 0 2px 3px rgba(255, 255, 255, 0.85);
+}
+
+.btn-bling-gold:hover {
+  background: linear-gradient(180deg, #FFF7B2 0%, #FDE047 35%, #F59E0B 80%, #D97706 100%);
+  box-shadow:
+    0 6px 0 #92400E,
+    0 18px 40px rgba(253, 224, 71, 0.68),
+    inset 0 2px 4px rgba(255, 255, 255, 0.95);
+}
+
+.btn-bling-gold:active {
+  transform: translateY(3px) scale(0.985);
+  box-shadow:
+    0 3px 0 #92400E,
+    0 8px 20px rgba(250, 204, 21, 0.45);
+}
+
+.btn-vermilion {
+  background: linear-gradient(180deg, #FB7185 0%, #E11D48 45%, #B91C1C 100%);
+  color: #FFFBEB;
+  border: 2px solid #FDE68A;
+  box-shadow:
+    0 5px 0 #7F1D1D,
+    0 12px 28px rgba(225, 29, 72, 0.48),
+    inset 0 2px 3px rgba(255, 240, 220, 0.5);
+}
+
+.btn-vermilion:hover {
+  background: linear-gradient(180deg, #FDA4AF 0%, #F43F5E 42%, #DC2626 100%);
+}
+
+.btn-bronze {
+  background: linear-gradient(180deg, #FCD34D 0%, #D97706 100%);
+  color: #2B1304;
+  border: 1.5px solid #FEF3C7;
+  box-shadow: 0 4px 0 #92400E, 0 10px 22px rgba(217, 119, 6, 0.4);
+}
+
+/* Text Sparkle Glow */
+.text-gold-glow {
+  text-shadow:
+    0 2px 0 rgba(120, 53, 15, 0.9),
+    0 0 24px rgba(253, 224, 71, 0.72),
+    0 0 42px rgba(245, 158, 11, 0.45);
+}
+
+@keyframes softEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes sparkleTwinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.65) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.22) rotate(18deg);
+  }
+}
+
+@keyframes sparkleRise {
+  0% {
+    opacity: 0;
+    transform: translateY(0) scale(0.7);
+  }
+  20% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-160px) scale(1.1);
+  }
+}
+
+@keyframes spotlightSway {
+  0%, 100% {
+    opacity: 0.82;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes basketShake {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  15% { transform: translate(-6px, -3px) rotate(-3deg); }
+  30% { transform: translate(6px, -5px) rotate(3deg); }
+  45% { transform: translate(-5px, 2px) rotate(-2deg); }
+  60% { transform: translate(5px, -3px) rotate(2.5deg); }
+  75% { transform: translate(-4px, -2px) rotate(-1.5deg); }
+}
+
+@keyframes diceTumble {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(95deg) scale(1.12); }
+  50% { transform: rotate(190deg) scale(0.94); }
+  75% { transform: rotate(280deg) scale(1.08); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes tokenPulse {
+  0%, 100% { transform: scale(1); opacity: 0.95; }
+  50% { transform: scale(1.15); opacity: 0.45; }
+}
+
+@keyframes kenBurnsSlow {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.07); }
+}
+
+.animate-soft-enter {
+  animation: softEnter 340ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-sparkle-twinkle {
+  animation: sparkleTwinkle var(--dur, 2.8s) ease-in-out var(--delay, 0s) infinite;
+}
+
+.animate-sparkle-rise {
+  animation: sparkleRise var(--dur, 4.2s) ease-out var(--delay, 0s) infinite;
+}
+
+.animate-spotlight-sway {
+  animation: spotlightSway 5.5s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 3.2s ease-in-out infinite;
+}
+
+.animate-basket-shake {
+  animation: basketShake 420ms ease-in-out infinite;
+}
+
+.animate-dice-tumble {
+  animation: diceTumble 280ms linear infinite;
+}
+
+.animate-token-pulse {
+  animation: tokenPulse 1.3s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 20s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-soft-enter,
+  .animate-sparkle-twinkle,
+  .animate-sparkle-rise,
+  .animate-spotlight-sway,
+  .animate-float-gentle,
+  .animate-basket-shake,
+  .animate-dice-tumble,
+  .animate-token-pulse,
+  .animate-ken-burns {
+    animation: none !important;
+  }
+}
